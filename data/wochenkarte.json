@@ -1782,6 +1782,203 @@
           "alternative": null
         }
       ]
+    },
+    {
+      "kw": 51,
+      "woche": "14.–18.12.2026",
+      "pdf": "downloads/wochenkarte_kw51.pdf",
+      "tage": [
+        {
+          "tag": "Montag",
+          "datum": "2026-12-14",
+          "haupt": {
+            "name": "Gänsekeule mit Rotkohl und Grünkohl",
+            "allergene": [
+              "S",
+              "M",
+              "G"
+            ],
+            "preis": 21.9
+          },
+          "extra": [
+            {
+              "label": "Alternative",
+              "name": "Kassler mit Grünkohl und Bratkartoffeln",
+              "allergene": [],
+              "preis": 9.5
+            },
+            {
+              "label": "Eintopf",
+              "name": "Erbseneintopf",
+              "allergene": [
+                "C"
+              ],
+              "preis": 6.5,
+              "zusatz": {
+                "name": "+ Bocki",
+                "allergene": [
+                  "S",
+                  "C"
+                ],
+                "preis": 8.5
+              }
+            }
+          ],
+          "alternative": null
+        },
+        {
+          "tag": "Dienstag",
+          "datum": "2026-12-15",
+          "haupt": {
+            "name": "Gänsekeule mit Rotkohl und Grünkohl",
+            "allergene": [
+              "S",
+              "M",
+              "G"
+            ],
+            "preis": 21.9
+          },
+          "extra": [
+            {
+              "label": "Alternative",
+              "name": "Kassler mit Grünkohl und Bratkartoffeln",
+              "allergene": [],
+              "preis": 9.5
+            },
+            {
+              "label": "Eintopf",
+              "name": "Erbseneintopf",
+              "allergene": [
+                "C"
+              ],
+              "preis": 6.5,
+              "zusatz": {
+                "name": "+ Bocki",
+                "allergene": [
+                  "S",
+                  "C"
+                ],
+                "preis": 8.5
+              }
+            }
+          ],
+          "alternative": null
+        },
+        {
+          "tag": "Mittwoch",
+          "datum": "2026-12-16",
+          "haupt": {
+            "name": "Gänsekeule mit Rotkohl und Grünkohl",
+            "allergene": [
+              "S",
+              "M",
+              "G"
+            ],
+            "preis": 21.9
+          },
+          "extra": [
+            {
+              "label": "Alternative",
+              "name": "Blutwurst mit Sauerkraut und Kartoffeln",
+              "allergene": [],
+              "preis": 8.9
+            },
+            {
+              "label": "Eintopf",
+              "name": "Erbseneintopf",
+              "allergene": [
+                "C"
+              ],
+              "preis": 6.5,
+              "zusatz": {
+                "name": "+ Bocki",
+                "allergene": [
+                  "S",
+                  "C"
+                ],
+                "preis": 8.5
+              }
+            }
+          ],
+          "alternative": null
+        },
+        {
+          "tag": "Donnerstag",
+          "datum": "2026-12-17",
+          "haupt": {
+            "name": "Gänsekeule mit Rotkohl und Grünkohl",
+            "allergene": [
+              "S",
+              "M",
+              "G"
+            ],
+            "preis": 21.9
+          },
+          "extra": [
+            {
+              "label": "Alternative",
+              "name": "Kassler mit Grünkohl und Bratkartoffeln",
+              "allergene": [],
+              "preis": 9.5
+            },
+            {
+              "label": "Eintopf",
+              "name": "Erbseneintopf",
+              "allergene": [
+                "C"
+              ],
+              "preis": 6.5,
+              "zusatz": {
+                "name": "+ Bocki",
+                "allergene": [
+                  "S",
+                  "C"
+                ],
+                "preis": 8.5
+              }
+            }
+          ],
+          "alternative": null
+        },
+        {
+          "tag": "Freitag",
+          "datum": "2026-12-18",
+          "haupt": {
+            "name": "Gänsekeule mit Rotkohl und Grünkohl",
+            "allergene": [
+              "S",
+              "M",
+              "G"
+            ],
+            "preis": 21.9
+          },
+          "extra": [
+            {
+              "label": "Alternative",
+              "name": "Kassler mit Grünkohl und Bratkartoffeln",
+              "allergene": [],
+              "preis": 9.5
+            },
+            {
+              "label": "Eintopf",
+              "name": "Erbseneintopf",
+              "allergene": [
+                "C"
+              ],
+              "preis": 6.5,
+              "zusatz": {
+                "name": "+ Bocki",
+                "allergene": [
+                  "S",
+                  "C"
+                ],
+                "preis": 8.5
+              }
+            }
+          ],
+          "alternative": null
+        }
+      ]
     }
   ]
 }
