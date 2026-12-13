@@ -19,7 +19,7 @@ Stand: 11.10.2026 · Seite ist zur Indexierung freigegeben.
 - Änderungen erscheinen erst nach erneutem Crawl. Beschleunigen: Search Console → URL-Prüfung → „Indexierung beantragen“.
 
 ## Nach Livegang
-- [ ] Google Search Console: Domain-Property anlegen, `sitemap.xml` einreichen
-- [ ] Google-Unternehmensprofil mit Website-URL verknüpfen
+- [x] Google Search Console: Domain-Property anlegen, `sitemap.xml` einreichen, erledigt 13.12.2026
+- [ ] Google-Unternehmensprofil mit Website-URL verknüpfen (Stand 13.12.2026: verknüpft, aber als `https://www.feldkueche-robseking.de/#wochenkarte`. `#wochenkarte` soll raus, Inhaber fragen)
 - [ ] Rich-Results-Test für die Startseite
 - [ ] `lastmod` in `sitemap.xml` bei größeren Änderungen anpassen

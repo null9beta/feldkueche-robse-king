@@ -12,10 +12,10 @@
 ## Nach Livegang
 - [x] `feldkueche-robseking.de` → `www.feldkueche-robseking.de` (vorhanden)
 - [ ] `feldküche-robseking.de` (mit/ohne www) → `https://www.feldkueche-robseking.de/` prüfen
-- [ ] Search Console + Sitemap einreichen (siehe 08)
+- [x] Search Console + Sitemap einreichen (siehe 08), erledigt 13.12.2026
 - [ ] Umami-Dashboard Realtime prüfen (beide Domains)
 - [ ] Events stichprobenartig testen (PDF-Download, Anruf-Link)
 - [ ] Wöchentlich neue Wochenkarte einpflegen (siehe 06)
 
 - [x] Hinweis „Geänderte Öffnungszeiten“ (Leiste oben + Stempel im Kontakt) entfernen, erledigt 13.12.2026 (siehe 02)
-- [ ] Öffnungszeiten im Google-Unternehmensprofil auf 7–14 Uhr ändern
+- [x] Öffnungszeiten im Google-Unternehmensprofil auf 7–14 Uhr ändern, erledigt 13.12.2026
