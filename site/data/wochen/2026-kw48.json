@@ -1,0 +1,168 @@
+{
+  "kw": 48,
+  "jahr": 2026,
+  "montag": "2026-11-23",
+  "woche": "23.–27.11.",
+  "pdf": "downloads/wochenkarte_kw48.pdf",
+  "tage": [
+    {
+      "tag": "Montag",
+      "datum": "2026-11-23",
+      "haupt": {
+        "name": "Jägerschnitzel mit Nudeln",
+        "allergene": [
+          "E",
+          "G"
+        ],
+        "preis": 7.9
+      },
+      "extra": [
+        {
+          "label": "Eintopf",
+          "name": "Grüner Bohneneintopf",
+          "allergene": [
+            "C"
+          ],
+          "preis": 6.6,
+          "zusatz": {
+            "name": "+ Bocki",
+            "allergene": [],
+            "preis": 8.5
+          }
+        }
+      ],
+      "alternative": null
+    },
+    {
+      "tag": "Dienstag",
+      "datum": "2026-11-24",
+      "haupt": {
+        "name": "Schweinekotelett mit Rosenkohl und Kartoffeln",
+        "allergene": [
+          "E",
+          "G"
+        ],
+        "preis": 9.5
+      },
+      "extra": [
+        {
+          "label": "Eintopf",
+          "name": "Grüner Bohneneintopf",
+          "allergene": [
+            "C"
+          ],
+          "preis": 6.6,
+          "zusatz": {
+            "name": "+ Bocki",
+            "allergene": [],
+            "preis": 8.5
+          }
+        }
+      ],
+      "alternative": null
+    },
+    {
+      "tag": "Mittwoch",
+      "datum": "2026-11-25",
+      "haupt": {
+        "name": "Königsberger Klopse mit Kartoffeln",
+        "allergene": [
+          "E",
+          "G",
+          "M"
+        ],
+        "preis": 8.9
+      },
+      "extra": [
+        {
+          "label": "Eintopf",
+          "name": "Grüner Bohneneintopf",
+          "allergene": [
+            "C"
+          ],
+          "preis": 6.6,
+          "zusatz": {
+            "name": "+ Bocki",
+            "allergene": [],
+            "preis": 8.5
+          }
+        }
+      ],
+      "alternative": {
+        "typ": "vegetarisch",
+        "name": "Rote-Bete-Bowl",
+        "allergene": [
+          "M"
+        ],
+        "preis": 7.5
+      }
+    },
+    {
+      "tag": "Donnerstag",
+      "datum": "2026-11-26",
+      "haupt": {
+        "name": "Süßsaure Eier mit Kartoffelstampf",
+        "allergene": [
+          "E",
+          "M"
+        ],
+        "preis": 8.5
+      },
+      "extra": [
+        {
+          "label": "Eintopf",
+          "name": "Grüner Bohneneintopf",
+          "allergene": [
+            "C"
+          ],
+          "preis": 6.6,
+          "zusatz": {
+            "name": "+ Bocki",
+            "allergene": [],
+            "preis": 8.5
+          }
+        }
+      ],
+      "alternative": null
+    },
+    {
+      "tag": "Freitag",
+      "datum": "2026-11-27",
+      "haupt": {
+        "name": "BIG Berliner Boy mit Rotkohl und Kartoffeln",
+        "allergene": [
+          "S",
+          "E",
+          "G"
+        ],
+        "preis": 8.9
+      },
+      "extra": [
+        {
+          "label": "Alternative",
+          "name": "Kirschsuppe mit Klüten",
+          "allergene": [
+            "M",
+            "E",
+            "G"
+          ],
+          "preis": 8.9
+        },
+        {
+          "label": "Eintopf",
+          "name": "Grüner Bohneneintopf",
+          "allergene": [
+            "C"
+          ],
+          "preis": 6.6,
+          "zusatz": {
+            "name": "+ Bocki",
+            "allergene": [],
+            "preis": 8.5
+          }
+        }
+      ],
+      "alternative": null
+    }
+  ]
+}

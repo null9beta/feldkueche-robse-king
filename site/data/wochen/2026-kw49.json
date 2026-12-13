@@ -1,0 +1,121 @@
+{
+  "kw": 49,
+  "jahr": 2026,
+  "montag": "2026-11-30",
+  "woche": "30.11.–04.12.",
+  "pdf": "downloads/wochenkarte_kw49.pdf",
+  "tage": [
+    {
+      "tag": "Montag",
+      "datum": "2026-11-30",
+      "haupt": {
+        "name": "Jägerschnitzel mit Nudeln",
+        "allergene": [],
+        "preis": 7.9
+      },
+      "extra": [
+        {
+          "label": "Alternative",
+          "name": "Wurstgulasch mit Nudeln",
+          "allergene": [],
+          "preis": 7.9
+        },
+        {
+          "label": "Suppe",
+          "name": "Käse-Lauch-Suppe",
+          "allergene": [],
+          "preis": 8
+        }
+      ],
+      "alternative": null
+    },
+    {
+      "tag": "Dienstag",
+      "datum": "2026-12-01",
+      "haupt": {
+        "name": "Prager Schinken mit Kartoffeln und Sauerkraut",
+        "allergene": [],
+        "preis": 9.5
+      },
+      "extra": [
+        {
+          "label": "Suppe",
+          "name": "Käse-Lauch-Suppe",
+          "allergene": [],
+          "preis": 8
+        }
+      ],
+      "alternative": null
+    },
+    {
+      "tag": "Mittwoch",
+      "datum": "2026-12-02",
+      "haupt": {
+        "name": "Blutwurst mit Kartoffeln und Sauerkraut",
+        "allergene": [],
+        "preis": 8.9
+      },
+      "extra": [
+        {
+          "label": "Suppe",
+          "name": "Käse-Lauch-Suppe",
+          "allergene": [],
+          "preis": 8
+        }
+      ],
+      "alternative": null
+    },
+    {
+      "tag": "Donnerstag",
+      "datum": "2026-12-03",
+      "haupt": {
+        "name": "Hackbraten mit Kartoffeln und Mischgemüse",
+        "allergene": [],
+        "preis": 9.5
+      },
+      "extra": [
+        {
+          "label": "Eintopf",
+          "name": "Erbseneintopf",
+          "allergene": [],
+          "preis": 6.5,
+          "zusatz": {
+            "name": "+ Bocki",
+            "allergene": [],
+            "preis": 8.5
+          }
+        }
+      ],
+      "alternative": null
+    },
+    {
+      "tag": "Freitag",
+      "datum": "2026-12-04",
+      "haupt": {
+        "name": "Spießbraten mit Kartoffeln und Rotkohl",
+        "allergene": [],
+        "preis": 9.5
+      },
+      "extra": [
+        {
+          "label": "Alternative",
+          "name": "Milchreis mit Birnenkompott",
+          "allergene": [],
+          "preis": 8.9
+        },
+        {
+          "label": "Eintopf",
+          "name": "Erbseneintopf",
+          "allergene": [],
+          "preis": 6.5,
+          "zusatz": {
+            "name": "+ Bocki",
+            "allergene": [],
+            "preis": 8.5
+          }
+        }
+      ],
+      "alternative": null
+    }
+  ]
+}

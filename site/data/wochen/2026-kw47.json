@@ -1,0 +1,165 @@
+{
+  "kw": 47,
+  "jahr": 2026,
+  "montag": "2026-11-16",
+  "woche": "16.–20.11.",
+  "pdf": "downloads/wochenkarte_kw47.pdf",
+  "tage": [
+    {
+      "tag": "Montag",
+      "datum": "2026-11-16",
+      "haupt": {
+        "name": "Spinat mit Spiegeleiern und Kartoffeln",
+        "allergene": [
+          "E",
+          "M"
+        ],
+        "preis": 7.9,
+        "label": "vegetarisch"
+      },
+      "extra": [
+        {
+          "label": "Eintopf",
+          "name": "Möhreneintopf",
+          "allergene": [
+            "S",
+            "C"
+          ],
+          "preis": 6.5,
+          "zusatz": {
+            "name": "+ Bocki",
+            "allergene": [],
+            "preis": 8.5
+          }
+        }
+      ],
+      "alternative": null
+    },
+    {
+      "tag": "Dienstag",
+      "datum": "2026-11-17",
+      "haupt": {
+        "name": "Grünkohl mit Kartoffeln und Knacker",
+        "allergene": [
+          "S"
+        ],
+        "preis": 9.5
+      },
+      "extra": [
+        {
+          "label": "Eintopf",
+          "name": "Möhreneintopf",
+          "allergene": [
+            "S",
+            "C"
+          ],
+          "preis": 6.5,
+          "zusatz": {
+            "name": "+ Bocki",
+            "allergene": [],
+            "preis": 8.5
+          }
+        }
+      ],
+      "alternative": {
+        "typ": "vegetarisch",
+        "name": "Kichererbsen-Curry mit Reis",
+        "allergene": [],
+        "preis": 8.9
+      }
+    },
+    {
+      "tag": "Mittwoch",
+      "datum": "2026-11-18",
+      "haupt": {
+        "name": "Blutwurst mit Sauerkraut und Kartoffeln",
+        "allergene": [
+          "S"
+        ],
+        "preis": 8.9
+      },
+      "extra": [
+        {
+          "label": "Eintopf",
+          "name": "Möhreneintopf",
+          "allergene": [
+            "S",
+            "C"
+          ],
+          "preis": 6.5,
+          "zusatz": {
+            "name": "+ Bocki",
+            "allergene": [],
+            "preis": 8.5
+          }
+        }
+      ],
+      "alternative": null
+    },
+    {
+      "tag": "Donnerstag",
+      "datum": "2026-11-19",
+      "haupt": {
+        "name": "Hackbraten mit Mischgemüse und Kartoffeln",
+        "allergene": [
+          "G",
+          "E",
+          "M",
+          "S"
+        ],
+        "preis": 9.5
+      },
+      "extra": [
+        {
+          "label": "Eintopf",
+          "name": "Möhreneintopf",
+          "allergene": [
+            "S",
+            "C"
+          ],
+          "preis": 6.5,
+          "zusatz": {
+            "name": "+ Bocki",
+            "allergene": [],
+            "preis": 8.5
+          }
+        }
+      ],
+      "alternative": null
+    },
+    {
+      "tag": "Freitag",
+      "datum": "2026-11-20",
+      "haupt": {
+        "name": "Hühnerfrikassee mit Reis",
+        "allergene": [
+          "E",
+          "M"
+        ],
+        "preis": 9.5
+      },
+      "extra": [
+        {
+          "label": "Eintopf",
+          "name": "Möhreneintopf",
+          "allergene": [
+            "S",
+            "C"
+          ],
+          "preis": 6.5,
+          "zusatz": {
+            "name": "+ Bocki",
+            "allergene": [],
+            "preis": 8.5
+          }
+        }
+      ],
+      "alternative": {
+        "typ": "vegetarisch",
+        "name": "Hefeklöße mit heißen Heidelbeeren und Vanillesoße",
+        "allergene": [],
+        "preis": 9.5
+      }
+    }
+  ]
+}

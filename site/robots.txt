@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.feldkueche-robseking.de/sitemap.xml

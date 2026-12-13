@@ -1,0 +1,256 @@
+/* Feldküche Robse King – gemeinsames Stylesheet */
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background-color:#EFE6D2;color:#1E1B17;font-family:'Alegreya Sans',system-ui,sans-serif;font-size:18px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:#7A2E25;text-underline-offset:3px}
+a:hover{color:#1E1B17}
+:focus-visible{outline:3px solid #E2A21B;outline-offset:3px;border-radius:2px}
+img{display:block;max-width:100%}
+h1,h2,h3,p{margin:0}
+.paper{min-height:100vh;background-color:#EFE6D2;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .35 0 0 0 0 .2 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.wrap{max-width:1280px;margin:0 auto;padding-left:clamp(16px,4vw,40px);padding-right:clamp(16px,4vw,40px)}
+.fell{font-family:'IM Fell English SC',Georgia,serif;font-weight:400}
+.rye{font-family:Rye,serif;font-weight:400}
+.overline{font-size:15px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#5E6552}
+.h2{font-family:'IM Fell English SC',Georgia,serif;font-weight:400;font-size:clamp(40px,5.6vw,64px);line-height:1;color:#7A2E25;margin-top:10px;text-wrap:balance}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sec{padding:clamp(56px,9vw,112px) 0}
+.btn{text-decoration:none;font-weight:700;font-size:17px;padding:12px 22px;min-height:48px;display:inline-flex;align-items:center;gap:10px;border-radius:3px}
+.btn .ar{font-size:20px;line-height:1}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(239,230,210,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid #C8AE8A}
+.site-header .bar{padding-top:10px;padding-bottom:10px;display:flex;align-items:center;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#7A2E25}
+.brand:hover{color:#7A2E25}
+.badge{width:56px;height:56px;border-radius:50%;overflow:hidden;flex:none;box-shadow:0 0 0 2px #EFE6D2,0 0 0 3px #C8AE8A;background:#EFE6D2}
+.badge img,.foot-badge img{width:100%;height:100%;object-fit:cover;transform:scale(1.04)}
+.brand-text{font-family:'IM Fell English SC',Georgia,serif;font-size:21px;line-height:1}
+.spacer{flex:1}
+.nav{display:flex;gap:4px;align-items:center}
+.nav a{color:#1E1B17;text-decoration:none;font-weight:500;font-size:17px;padding:10px 12px;border-radius:4px;min-height:44px;display:flex;align-items:center}
+.nav a:hover{color:#7A2E25;background:#E2D3B3}
+.status{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:500;padding:6px 12px;border:1px solid #C8AE8A;border-radius:999px;white-space:nowrap}
+.status .dot{width:8px;height:8px;border-radius:50%;background:#b39b78}
+.status.open .dot{background:#5E6552}
+.status .short{display:none}
+.burger{display:none;width:48px;height:48px;border:1px solid #1E1B17;background:transparent;border-radius:4px;align-items:center;justify-content:center;flex-direction:column;gap:5px;cursor:pointer;padding:0}
+.burger span{width:22px;height:2px;background:#1E1B17}
+.mnav{border-top:1px solid #C8AE8A;padding-top:8px;padding-bottom:16px;display:flex;flex-direction:column}
+.mnav[hidden]{display:none}
+.mnav a{color:#1E1B17;text-decoration:none;font-family:'IM Fell English SC',Georgia,serif;font-size:24px;padding:10px 0;min-height:48px;border-bottom:1px solid #E2D3B3}
+@media (max-width:979px){.nav{display:none}.burger{display:flex}}
+@media (min-width:980px){.mnav{display:none!important}}
+@media (max-width:479px){.brand-text{display:none}}
+@media (max-width:599px){.status .long{display:none}.status .short{display:inline}}
+
+/* Hinweis Öffnungszeiten */
+.notice{background:#7A2E25;color:#EFE6D2}
+.notice .wrap{padding-top:10px;padding-bottom:10px;display:flex;align-items:center;gap:10px 16px;flex-wrap:wrap}
+.notice .neu{font-family:Rye,serif;font-size:14px;letter-spacing:.06em;color:#7A2E25;background:#EFE6D2;padding:3px 9px 2px;border-radius:2px;transform:rotate(-4deg);flex:none}
+.notice p{flex:1;min-width:220px;font-size:17px;line-height:1.35;text-wrap:pretty}
+
+/* Hero */
+.hero{position:relative;min-height:min(86vh,780px);display:flex;align-items:flex-end;overflow:hidden;background:#1E1B17}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:20% 40%}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,27,23,0) 45%,rgba(30,27,23,.55) 100%)}
+.hero .inner{position:relative;width:100%;padding-top:clamp(16px,4vw,40px);padding-bottom:clamp(20px,5vw,56px)}
+.hero-card{position:relative;background:#EFE6D2;max-width:520px;padding:clamp(24px,4vw,40px);box-shadow:0 20px 50px rgba(30,27,23,.35)}
+.corner{position:absolute;width:22px;height:22px;border:0 solid #C8AE8A}
+.corner.tl{top:8px;left:8px;border-top-width:2px;border-left-width:2px}
+.corner.tr{top:8px;right:8px;border-top-width:2px;border-right-width:2px}
+.corner.bl{bottom:8px;left:8px;border-bottom-width:2px;border-left-width:2px}
+.corner.br{bottom:8px;right:8px;border-bottom-width:2px;border-right-width:2px}
+.hero h1{font-family:'IM Fell English SC',Georgia,serif;font-weight:400;font-size:clamp(40px,6vw,64px);line-height:.98;color:#7A2E25;margin-top:10px;text-wrap:balance}
+.tnt-line{margin-top:18px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.tnt-line .rye{font-size:34px;line-height:1;color:#1E1B17}
+.tnt-line .claim{font-size:20px;font-weight:500}
+.hero-meta{margin-top:6px;font-size:18px}
+.hero-btns{display:grid;grid-template-columns:auto auto auto;gap:8px;margin-top:24px}
+.hero-btns a{color:#1E1B17;text-decoration:none;font-weight:700;font-size:16px;padding:12px 14px;min-height:48px;display:inline-flex;align-items:center;justify-content:center;text-align:center;white-space:nowrap;border-radius:3px;border:2px solid #1E1B17}
+.hero-btns a:hover{background:#1E1B17;color:#EFE6D2}
+.hero-btns a.primary{background:#7A2E25;color:#EFE6D2;border-color:#7A2E25}
+.hero-btns a.primary:hover{background:#1E1B17;border-color:#1E1B17}
+@media (max-width:559px){.hero-btns{grid-template-columns:1fr 1fr}.hero-btns a.primary{grid-column:1 / -1}}
+
+/* Bon (Vorbestellen) */
+.bon{position:absolute;z-index:3;left:calc(100% + 32px);top:28px;width:260px;transform:rotate(2.5deg);filter:drop-shadow(0 12px 18px rgba(30,27,23,.35))}
+.bon.mobile{display:none;position:relative;left:auto;top:auto;width:auto;max-width:520px;margin:34px 6px 0;transform:rotate(-1deg)}
+@media (max-width:899px){.bon.desk{display:none}.bon.mobile{display:block}}
+.bon .tape{position:absolute;z-index:1;top:-10px;left:50%;width:74px;height:22px;margin-left:-37px;background:rgba(226,211,179,.85);transform:rotate(-3deg);box-shadow:0 1px 2px rgba(30,27,23,.15)}
+.bon .paperbon{background:#FBF7EE;color:#1E1B17;padding:22px 20px 30px;-webkit-mask:radial-gradient(7px at 50% 100%,transparent 98%,#000) 50% 100%/14px 100% repeat-x;mask:radial-gradient(7px at 50% 100%,transparent 98%,#000) 50% 100%/14px 100% repeat-x;display:flex;flex-direction:column;gap:12px}
+.bon .top{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:2px dashed #C8AE8A;padding-bottom:10px}
+.bon .top .fell{font-size:22px;line-height:1.05;color:#7A2E25}
+.bon .top .tag{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#5E6552}
+.bon .t1{font-weight:800;font-size:18px;line-height:1.25}
+.bon .t2{font-size:16px;line-height:1.4}
+.bon .bottom{display:flex;align-items:center;gap:12px;border-top:2px dashed #C8AE8A;padding-top:12px}
+.bon .bottom a{flex:1;color:#1E1B17;font-weight:800;font-size:20px;text-decoration:none;min-height:44px;display:flex;align-items:center}
+.bon .bottom a:hover{color:#7A2E25}
+.tile{width:40px;aspect-ratio:3/4;background:#EDE0C4;border:1px solid #a88f6b;border-radius:2px;display:flex;align-items:center;justify-content:center;font-family:Rye,serif;font-size:13px;color:#7A2E25;transform:rotate(8deg);flex:none}
+
+/* Wochenkarte */
+.wk{position:relative;background:#1E1B17;color:#EFE6D2}
+.wk .stamp{position:absolute;z-index:5;right:clamp(16px,6vw,96px);top:calc(-1 * clamp(70px,9vw,120px));width:clamp(130px,17vw,230px);aspect-ratio:1;border-radius:50%;background:#EFE6D2;padding:6px;box-shadow:0 0 0 2px #C8AE8A,0 14px 30px rgba(30,27,23,.4);transform:rotate(-9deg);pointer-events:none}
+.wk .stamp img{width:100%;height:100%;border-radius:50%;object-fit:cover;transform:scale(1.04);filter:sepia(.12) saturate(.95)}
+.wk-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px}
+.wk-head .overline{color:#EFE6D2}
+.wk-head h2{margin-top:10px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px}
+.wk-head h2 .rye{font-size:clamp(56px,9vw,96px);line-height:.9;color:#EFE6D2}
+.wk-head h2 .fell{font-size:clamp(26px,3.4vw,40px);color:#E2D3B3}
+.wk-btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn.light{color:#1E1B17;background:#EFE6D2}
+.btn.light:hover{background:#E2A21B;color:#1E1B17}
+.btn.ghost-light{color:#EFE6D2;background:transparent;border:2px solid #EFE6D2}
+.btn.ghost-light:hover{background:#EFE6D2;color:#1E1B17}
+.days{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+@media (max-width:1099px){.days{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}}
+@media (max-width:699px){.days{grid-template-columns:1fr}}
+.day{position:relative;display:flex;flex-direction:column;padding:22px 20px 20px;border-radius:4px;border:1px solid #5E6552;background:#5E6552}
+.day.today{border:2px solid #E2A21B;background:#4c5243}
+.day-top{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:28px}
+.day h3{font-family:'IM Fell English SC',Georgia,serif;font-weight:400;font-size:28px;line-height:1;color:#EFE6D2}
+.day.today h3{color:#E2A21B}
+.today-badge{background:#E2A21B;color:#1E1B17;font-size:14px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:2px}
+.day .date{font-size:15px;color:#EFE6D2;margin-top:4px}
+.day .body{margin-top:18px;flex:1;display:flex;flex-direction:column}
+.lbl{font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#E2A21B}
+.main-name{font-size:19px;font-weight:700;line-height:1.3;text-wrap:pretty}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.al{font-size:14px;color:#EFE6D2;letter-spacing:.04em}
+.p-main{font-size:20px;font-weight:800;color:#EFE6D2}
+.p{font-size:18px;font-weight:700}
+.div{height:1px;background:rgba(239,230,210,.3);margin:16px 0}
+.x-name{font-size:17px;font-weight:700;line-height:1.3;margin-top:2px;text-wrap:pretty}
+.addon{font-size:16px}
+.alt{display:flex;gap:10px;align-items:flex-start}
+.alt .v{flex:none;width:26px;height:26px;border-radius:50%;background:#EFE6D2;color:#5E6552;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.alt .typ{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#EFE6D2}
+.alt .a-name{font-size:17px;line-height:1.3;margin-top:2px;text-wrap:pretty}
+.wk-note{margin-top:28px;font-size:15px;color:#EFE6D2}
+.wk-note a{color:#EFE6D2}
+.wk-note a:hover{color:#E2A21B}
+.wk-empty{margin-top:48px;font-size:19px;max-width:640px}
+.wk-empty a{color:#EFE6D2}
+
+/* Speisekarte */
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px}
+.btn.outline-red{color:#7A2E25;border:2px solid #7A2E25}
+.btn.outline-red:hover{background:#7A2E25;color:#EFE6D2}
+.menu{position:relative;margin-top:44px;background:#E2D3B3;padding:clamp(24px,4vw,56px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:40px clamp(32px,5vw,72px)}
+.menu .corner{width:26px;height:26px;border-color:#7A2E25;opacity:.5}
+.menu .corner.tl,.menu .corner.tr{top:10px}.menu .corner.bl,.menu .corner.br{bottom:10px}
+.menu .corner.tl,.menu .corner.bl{left:10px}.menu .corner.tr,.menu .corner.br{right:10px}
+.menu-col{display:flex;flex-direction:column;gap:36px}
+.menu h3{font-family:'IM Fell English SC',Georgia,serif;font-weight:400;font-size:28px;color:#7A2E25;display:flex;align-items:center;gap:14px}
+.menu h3::after{content:"";flex:1;height:1px;background:#C8AE8A}
+.menu ul{list-style:none;margin:12px 0 0;padding:0}
+.menu li{display:flex;align-items:baseline;gap:10px;padding:9px 0;border-bottom:1px dotted #b39b78}
+.menu .n{font-size:18px;font-weight:500;line-height:1.3}
+.menu .k{font-size:13px;color:#6b5a43;letter-spacing:.04em;white-space:nowrap}
+.menu .pr{margin-left:auto;font-size:18px;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.note{margin-top:20px;font-size:15px;color:#5a5044}
+
+/* Über uns */
+.orn{display:flex;align-items:center;gap:16px;margin-bottom:clamp(40px,6vw,72px)}
+.orn .l{flex:1;height:1px;background:#C8AE8A}
+.orn .d{width:10px;height:10px;background:#7A2E25;transform:rotate(45deg)}
+.uu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:clamp(32px,5vw,72px);align-items:center}
+.uu-text{display:flex;flex-direction:column;gap:16px;margin-top:28px;font-size:19px;line-height:1.6;text-wrap:pretty}
+figure{margin:0}
+.robert img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 35%;border-radius:2px}
+.robert figcaption{margin-top:10px;font-size:15px;color:#5a5044}
+.rooms{margin-top:clamp(40px,6vw,72px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));grid-auto-rows:clamp(220px,24vw,320px);gap:12px}
+.rooms figure{position:relative;overflow:hidden;border-radius:2px}
+.rooms figure.wide{grid-column:span 2}
+@media (max-width:979px){.rooms figure.wide{grid-column:auto}}
+.rooms img{width:100%;height:100%;object-fit:cover}
+.rooms figcaption{position:absolute;left:10px;bottom:10px;background:rgba(30,27,23,.82);color:#EFE6D2;font-size:14px;font-weight:500;padding:4px 10px;border-radius:2px}
+
+/* Catering */
+.cat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:20px}
+.cat-main{grid-column:span 2;background:#5E6552;color:#EFE6D2;padding:clamp(28px,5vw,56px);border-radius:2px;display:flex;flex-direction:column;gap:18px;justify-content:center}
+@media (max-width:979px){.cat-main{grid-column:span 1}}
+.cat-main .overline{color:#E2D3B3}
+.cat-main h2{font-family:'IM Fell English SC',Georgia,serif;font-weight:400;font-size:clamp(36px,4.8vw,56px);line-height:1;text-wrap:balance}
+.cat-main p.txt{font-size:19px;line-height:1.55;max-width:560px}
+.cat-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.btn.light2{background:#EFE6D2;color:#1E1B17}
+.btn.light2:hover{background:#E2A21B;color:#1E1B17}
+.treue{position:relative;background:#C8AE8A;padding:clamp(24px,4vw,40px);padding-bottom:calc(clamp(24px,4vw,40px) + 110px);border-radius:2px;display:flex;flex-direction:column;gap:18px;box-shadow:inset 0 0 0 1px #a88f6b}
+.treue>img{position:absolute;z-index:2;right:-18px;bottom:24px;width:min(92%,440px);height:auto;transform:rotate(-10deg);transform-origin:100% 100%;border-radius:3px;box-shadow:0 1px 0 rgba(255,255,255,.4) inset,0 10px 24px rgba(30,27,23,.35),0 2px 4px rgba(30,27,23,.25);pointer-events:none}
+.stamps{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.stamps span{aspect-ratio:3/4;background:#EDE0C4;border:1px solid #a88f6b;border-radius:2px;box-shadow:inset 0 -2px 0 rgba(122,46,37,.08);display:flex;align-items:center;justify-content:center;font-family:Rye,serif;font-size:13px;color:#7A2E25}
+.treue h3{font-family:'IM Fell English SC',Georgia,serif;font-weight:400;font-size:30px;line-height:1.05;color:#1E1B17}
+.treue p{font-size:18px;margin-top:6px;color:#1E1B17}
+
+/* Anfahrt */
+.an{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:clamp(32px,5vw,64px);align-items:start}
+.an-left{display:flex;flex-direction:column;gap:28px}
+.hours{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 28px;font-size:19px;border-top:1px solid #C8AE8A;padding-top:20px}
+.hours dt{font-weight:700}
+.hours dd{margin:0;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.since{font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#7A2E25;border:1.5px solid #7A2E25;border-radius:2px;padding:1px 6px;transform:rotate(-3deg)}
+.an address{font-style:normal;font-size:19px;line-height:1.5;border-top:1px solid #C8AE8A;padding-top:20px}
+.pay{border-top:1px solid #C8AE8A;padding-top:20px}
+.pay .overline{letter-spacing:.1em}
+.pay ul{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.pay li{font-size:16px;font-weight:500;padding:6px 14px 6px 10px;min-height:44px;border:1px solid #C8AE8A;border-radius:4px;background:#FBF8F1;display:flex;align-items:center;gap:10px}
+.pay li img{height:22px;width:auto}
+.map{display:flex;flex-direction:column;gap:14px}
+.map figure{display:flex;flex-direction:column;gap:6px}
+.map figure img{width:100%;height:auto;aspect-ratio:4/3;border:1px solid #C8AE8A;background:#EFE6D2}
+.map figcaption{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 16px;font-size:13px;color:#5a5044}
+.map figcaption a{color:#5a5044}
+.seg{display:inline-flex;border:1px solid #C8AE8A;border-radius:3px;overflow:hidden;margin-left:auto}
+.seg button{all:unset;cursor:pointer;min-height:32px;padding:0 10px;display:flex;align-items:center;font-size:13px;font-weight:600;color:#5a5044}
+.seg button+button{border-left:1px solid #C8AE8A}
+.seg button[aria-pressed="true"]{background:#5E6552;color:#EFE6D2}
+.seg button:focus-visible{outline:3px solid #E2A21B;outline-offset:-3px}
+.btn.red{align-self:flex-start;background:#7A2E25;color:#EFE6D2}
+.btn.red:hover{background:#1E1B17;color:#EFE6D2}
+
+/* Kontakt */
+.ko{background:#E2D3B3;padding:clamp(48px,7vw,88px) 0}
+.ko .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(36px,5vw,72px);align-items:start}
+.ko-left{display:flex;flex-direction:column;gap:24px}
+.ko-links{display:flex;flex-direction:column;gap:4px;border-top:1px solid #C8AE8A;padding-top:18px}
+.ko-tel{font-size:clamp(24px,3vw,34px);font-weight:700;color:#1E1B17;text-decoration:none;min-height:48px;display:flex;align-items:center}
+.ko-tel:hover{color:#7A2E25}
+.ko-mail{font-size:clamp(18px,2.2vw,22px);font-weight:500;min-height:44px;display:flex;align-items:center;word-break:break-all}
+.social{display:flex;flex-direction:column;gap:16px}
+.social .intro{display:flex;flex-direction:column;gap:4px}
+.social .intro p:last-child{font-size:17px;text-wrap:pretty}
+.social ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));grid-auto-rows:60px;gap:8px}
+.social li{height:60px}
+.social a{height:100%;display:flex;align-items:center;gap:12px;padding:0 14px;background:#EFE6D2;border:1px solid #C8AE8A;border-radius:4px;text-decoration:none;color:#1E1B17}
+.social a:hover{border-color:#7A2E25;background:#FBF8F1;color:#1E1B17}
+.social a img{width:22px;height:22px;flex:none}
+.social .t{display:flex;flex-direction:column;flex:1;min-width:0;line-height:1.2}
+.social .t b{font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.social .t small{font-size:13px;color:#5a5044;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.social .go{color:#7A2E25;font-size:16px}
+
+/* Footer Startseite */
+.site-footer{background:#1E1B17;color:#E2D3B3;padding:clamp(48px,7vw,80px) 0 40px}
+.site-footer .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:36px}
+.foot-badge{display:block;width:96px;height:96px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 3px #1E1B17,0 0 0 4px #C8AE8A;background:#EFE6D2}
+.foot-name{font-family:'IM Fell English SC',Georgia,serif;font-size:24px;color:#EFE6D2;line-height:1.1}
+.foot-col{font-size:17px;line-height:1.6}
+.foot-h{font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#C8AE8A;margin-bottom:8px}
+.site-footer a{color:#E2D3B3}
+.site-footer a:hover{color:#E2A21B}
+.foot-nav{display:flex;flex-direction:column;font-size:17px}
+.foot-nav .foot-h{margin-bottom:4px}
+.foot-nav a{min-height:36px;display:flex;align-items:center}
+.foot-nav a.small{font-size:14px;color:#a39883;margin-top:8px}
+.copy{margin-top:48px;padding-top:20px;border-top:1px solid #3a352e;font-size:14px;color:#a39883}
+
+/* Unterseiten (Impressum, Datenschutz, Allergene) */
+body.sub{line-height:1.6}
+.sub ul{margin:0}
+.sub table{border-collapse:collapse}
+.sub .back:hover{background:#E2D3B3}
+.sub .fhov:hover{color:#E2A21B!important}
+.sub .optbtn:hover{background:#7A2E25!important;border-color:#7A2E25!important;color:#EFE6D2!important}
