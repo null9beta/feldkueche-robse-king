@@ -3,7 +3,7 @@
 ## Vor Livegang
 - [x] Umzug ins neue Repo-Format, erledigt 13.12.2026: Repo per PR umgestellt, Pages-Quelle „GitHub Actions“, Seite, Wochenkarte und Unterseiten geprüft, `docs/` nicht öffentlich.
 - [x] Fonts lokal einbinden (woff2), erledigt 13.12.2026
-- [ ] Claude Code einrichten und Repo verbinden (siehe 09)
+- [x] Claude Code einrichten und Repo verbinden (siehe 09), erledigt 13.12.2026
 - [ ] Bilder als WebP/AVIF mit `srcset`
 - [ ] Offizielle Zahlungs-Badges einsetzen
 - [ ] USt-IdNr. im Impressum (falls vorhanden)
