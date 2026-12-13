@@ -4,7 +4,7 @@
 - [x] Umzug ins neue Repo-Format, erledigt 13.12.2026: Repo per PR umgestellt, Pages-Quelle „GitHub Actions“, Seite, Wochenkarte und Unterseiten geprüft, `docs/` nicht öffentlich.
 - [x] Fonts lokal einbinden (woff2), erledigt 13.12.2026
 - [x] Claude Code einrichten und Repo verbinden (siehe 09), erledigt 13.12.2026
-- [ ] Bilder als WebP/AVIF mit `srcset`
+- [x] Bilder als WebP/AVIF mit `srcset`, erledigt 13.12.2026 (siehe 03)
 - [ ] Offizielle Zahlungs-Badges einsetzen
 - [ ] USt-IdNr. im Impressum (falls vorhanden)
 - [ ] Gerichte-Fotos für die Galerie. Die Galerie ist im schlanken Neubau nicht enthalten und wird mit den Fotos neu gebaut (Vorlage: `index.dc.html`).

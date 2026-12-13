@@ -10,7 +10,8 @@
 - **Schriften lokal** (`assets/fonts/*.woff2`, latin, `font-display: swap`), keine Verbindung zu Google Fonts. Passt zur Datenschutzerklärung (Abschnitt 6).
 - **Karten als statische SVGs** (`assets/karte-nah.svg`, `assets/karte-weit.svg`), selbst aus OpenStreetMap-Daten gerendert. Keine externen Requests, keine Abhängigkeit.
 - **„Route planen“ als Link** zu Google Maps (neuer Tab), kein Embed.
-- **Bilder**: JPG max. 2000px, Q82. Vor Livegang WebP/AVIF mit `srcset`, `loading="lazy"` unterhalb des Heros.
+- **Bilder**: JPG max. 2000px, Q82, bleibt als Rückfall (und für `og:image`/JSON-LD).
+- **AVIF/WebP mit `srcset` (13.12.2026):** Jedes Foto steht in `<picture>` mit `<source type="image/avif">`, `<source type="image/webp">` und dem JPG als `<img>`. Dateien `assets/<name>-<breite>.avif|webp` (AVIF `avifenc -q 60`, WebP `cwebp -q 80`). Breiten: Originalbreite, bei Bildern über 900 px zusätzlich 640; Logo 240/480; Treuekarte 480/960/1400. `sizes` passend zur Anzeigegröße, `width`/`height` am `<img>` gegen Layout-Sprünge. CSS: `picture{display:contents}`, Kind-Selektoren als `.hero>picture>img` bzw. `.treue>picture>img`. `loading="lazy"` unterhalb des Heros. · **Begründung:** Spart rund 40–80 % Datenmenge, vor allem am Handy; ohne Build-Schritt, das JPG bleibt für alte Browser. Neues Bild: beide Formate in denselben Breiten erzeugen und genauso einbinden.
 
 - **Schlanker Neubau statt Bündeln (13.12.2026):** Die vier Seiten sind normales HTML mit `assets/css/style.css` und `assets/js/main.js`. Die früheren Export-Regeln (Ladebildschirm neutralisieren, `.dc.html`-Links ersetzen, Meta-Block in den äußeren `<head>`) entfallen, weil nichts mehr gebündelt wird. Die Links zeigen direkt auf `*.html`, die Meta-Tags stehen direkt im `<head>`.
 

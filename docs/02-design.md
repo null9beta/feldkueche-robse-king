@@ -41,7 +41,7 @@ Detaillierte Maße je Sektion: `design_handoff_robse_king/README.md`.
 
 ## Hinweis „Telefonisch vorbestellen“ (12.10.2026)
 
-**Entscheidung:** Der Hinweis für Selbstabholer sitzt oben im Hero, Variante per Tweak „Vorbestellen-Hinweis“ wählbar: *Aus* (bisheriger Stand), *Stempel* (runder Gummistempel an der Hero-Karte, ganz anklickbar), *Leiste* (dunkle Zeile unter dem Header), *Bon* (angeklebter Bestellzettel rechts neben der Hero-Karte, unter 900 px mit Abstand unter der Karte statt darin). Vorauswahl: Bon (vom Kunden gewählt). Text: „Ruft gerne an und bestellt vor. Wenn ihr kommt, ist alles fertig.“ (doppeltes „vor“ vermieden). · **Begründung:** Greift die Stempel-Optik der Treuekarte auf; welche Variante live geht, ist noch offen.
+**Entscheidung:** Der Hinweis für Selbstabholer sitzt oben im Hero, Variante per Tweak „Vorbestellen-Hinweis“ wählbar: *Aus* (bisheriger Stand), *Stempel* (runder Gummistempel an der Hero-Karte, ganz anklickbar), *Leiste* (dunkle Zeile unter dem Header), *Bon* (angeklebter Bestellzettel rechts neben der Hero-Karte, unter 900 px mit Abstand unter der Karte statt darin). Vorauswahl: Bon (vom Kunden gewählt). Text: „Ruft gerne an und bestellt vor. Wenn ihr kommt, ist alles fertig.“ (doppeltes „vor“ vermieden). · **Begründung:** Greift die Stempel-Optik der Treuekarte auf. · **Entschieden (Stand 13.12.2026):** Live ist die Variante *Bon*; im schlanken Neubau gibt es keinen Tweak mehr, die anderen Varianten sind nicht eingebaut.
 
 **Entscheidung:** Jede Variante ist ein `tel:`-Link mit eigenem Umami-Event (`Hinweis: Anruf (Stempel|Leiste|Bon)`), alle mit `data-nosnippet`. · **Begründung:** Vergleichbar machen, ob der Hinweis Anrufe bringt; Google-Snippet bleibt sauber.
 
