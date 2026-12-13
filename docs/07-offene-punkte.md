@@ -1,7 +1,7 @@
 # Offene Punkte
 
 ## Vor Livegang
-- [ ] Umzug ins neue Repo-Format (siehe 09 „Umzug“): Inhalt von `design_handoff_robse_king/` ins Repo, Pages-Quelle auf „GitHub Actions“, Domain prüfen.
+- [x] Umzug ins neue Repo-Format, erledigt 13.12.2026: Repo per PR umgestellt, Pages-Quelle „GitHub Actions“, Seite, Wochenkarte und Unterseiten geprüft, `docs/` nicht öffentlich.
 - [x] Fonts lokal einbinden (woff2), erledigt 13.12.2026
 - [ ] Claude Code einrichten und Repo verbinden (siehe 09)
 - [ ] Bilder als WebP/AVIF mit `srcset`
