@@ -1,0 +1,326 @@
+{
+  "kw": 50,
+  "jahr": 2026,
+  "montag": "2026-12-07",
+  "woche": "07.–11.12.",
+  "pdf": "downloads/wochenkarte_kw50.pdf",
+  "tage": [
+    {
+      "tag": "Montag",
+      "datum": "2026-12-07",
+      "haupt": {
+        "name": "Jägerschnitzel mit Nudeln",
+        "allergene": [
+          "G",
+          "E"
+        ],
+        "preis": 7.9
+      },
+      "extra": [
+        {
+          "label": "Alternative",
+          "name": "Wurstgulasch mit Nudeln",
+          "allergene": [
+            "G",
+            "E",
+            "S",
+            "C"
+          ],
+          "preis": 7.9
+        },
+        {
+          "label": "Suppe",
+          "name": "Soljanka",
+          "allergene": [
+            "S",
+            "C",
+            "M"
+          ],
+          "preis": 6
+        },
+        {
+          "label": "Eintopf",
+          "name": "Möhreneintopf",
+          "allergene": [
+            "C"
+          ],
+          "preis": 6.5,
+          "zusatz": {
+            "name": "+ Bocki",
+            "allergene": [
+              "S",
+              "C"
+            ],
+            "preis": 8.5
+          }
+        },
+        {
+          "label": "Eintopf",
+          "name": "Erbseneintopf",
+          "allergene": [
+            "C"
+          ],
+          "preis": 6.5,
+          "zusatz": {
+            "name": "+ Bocki",
+            "allergene": [
+              "S",
+              "C"
+            ],
+            "preis": 8.5
+          }
+        }
+      ],
+      "alternative": null
+    },
+    {
+      "tag": "Dienstag",
+      "datum": "2026-12-08",
+      "haupt": {
+        "name": "Hühnerfrikassee mit Reis",
+        "allergene": [
+          "G",
+          "M",
+          "C"
+        ],
+        "preis": 9.5
+      },
+      "extra": [
+        {
+          "label": "Suppe",
+          "name": "Soljanka",
+          "allergene": [
+            "S",
+            "C",
+            "M"
+          ],
+          "preis": 6
+        },
+        {
+          "label": "Eintopf",
+          "name": "Möhreneintopf",
+          "allergene": [
+            "C"
+          ],
+          "preis": 6.5,
+          "zusatz": {
+            "name": "+ Bocki",
+            "allergene": [
+              "S",
+              "C"
+            ],
+            "preis": 8.5
+          }
+        },
+        {
+          "label": "Eintopf",
+          "name": "Erbseneintopf",
+          "allergene": [
+            "C"
+          ],
+          "preis": 6.5,
+          "zusatz": {
+            "name": "+ Bocki",
+            "allergene": [
+              "S",
+              "C"
+            ],
+            "preis": 8.5
+          }
+        }
+      ],
+      "alternative": null
+    },
+    {
+      "tag": "Mittwoch",
+      "datum": "2026-12-09",
+      "haupt": {
+        "name": "Eisbein mit Sauerkraut und Kartoffeln",
+        "allergene": [
+          "S",
+          "C"
+        ],
+        "preis": 10
+      },
+      "extra": [
+        {
+          "label": "Suppe",
+          "name": "Soljanka",
+          "allergene": [
+            "S",
+            "C",
+            "M"
+          ],
+          "preis": 6
+        },
+        {
+          "label": "Eintopf",
+          "name": "Möhreneintopf",
+          "allergene": [
+            "C"
+          ],
+          "preis": 6.5,
+          "zusatz": {
+            "name": "+ Bocki",
+            "allergene": [
+              "S",
+              "C"
+            ],
+            "preis": 8.5
+          }
+        },
+        {
+          "label": "Eintopf",
+          "name": "Erbseneintopf",
+          "allergene": [
+            "C"
+          ],
+          "preis": 6.5,
+          "zusatz": {
+            "name": "+ Bocki",
+            "allergene": [
+              "S",
+              "C"
+            ],
+            "preis": 8.5
+          }
+        }
+      ],
+      "alternative": null
+    },
+    {
+      "tag": "Donnerstag",
+      "datum": "2026-12-10",
+      "haupt": {
+        "name": "Schweinegulasch mit Rotkohl und Kartoffeln",
+        "allergene": [
+          "G",
+          "C"
+        ],
+        "preis": 9.5
+      },
+      "extra": [
+        {
+          "label": "Alternative",
+          "name": "Schweinegulasch mit Nudeln",
+          "allergene": [
+            "G",
+            "E",
+            "C"
+          ],
+          "preis": 8.9
+        },
+        {
+          "label": "Suppe",
+          "name": "Soljanka",
+          "allergene": [
+            "S",
+            "C",
+            "M"
+          ],
+          "preis": 6
+        },
+        {
+          "label": "Eintopf",
+          "name": "Möhreneintopf",
+          "allergene": [
+            "C"
+          ],
+          "preis": 6.5,
+          "zusatz": {
+            "name": "+ Bocki",
+            "allergene": [
+              "S",
+              "C"
+            ],
+            "preis": 8.5
+          }
+        },
+        {
+          "label": "Eintopf",
+          "name": "Erbseneintopf",
+          "allergene": [
+            "C"
+          ],
+          "preis": 6.5,
+          "zusatz": {
+            "name": "+ Bocki",
+            "allergene": [
+              "S",
+              "C"
+            ],
+            "preis": 8.5
+          }
+        }
+      ],
+      "alternative": null
+    },
+    {
+      "tag": "Freitag",
+      "datum": "2026-12-11",
+      "haupt": {
+        "name": "Kassler mit Sauerkraut und Kartoffeln",
+        "allergene": [
+          "S",
+          "C"
+        ],
+        "preis": 9.5
+      },
+      "extra": [
+        {
+          "label": "Alternative",
+          "name": "Topfenknödel mit Beeren",
+          "allergene": [
+            "G",
+            "E",
+            "M"
+          ],
+          "preis": 8.9
+        },
+        {
+          "label": "Suppe",
+          "name": "Soljanka",
+          "allergene": [
+            "S",
+            "C",
+            "M"
+          ],
+          "preis": 6
+        },
+        {
+          "label": "Eintopf",
+          "name": "Möhreneintopf",
+          "allergene": [
+            "C"
+          ],
+          "preis": 6.5,
+          "zusatz": {
+            "name": "+ Bocki",
+            "allergene": [
+              "S",
+              "C"
+            ],
+            "preis": 8.5
+          }
+        },
+        {
+          "label": "Eintopf",
+          "name": "Erbseneintopf",
+          "allergene": [
+            "C"
+          ],
+          "preis": 6.5,
+          "zusatz": {
+            "name": "+ Bocki",
+            "allergene": [
+              "S",
+              "C"
+            ],
+            "preis": 8.5
+          }
+        }
+      ],
+      "alternative": null
+    }
+  ]
+}
