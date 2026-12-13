@@ -17,4 +17,5 @@
 - [ ] Events stichprobenartig testen (PDF-Download, Anruf-Link)
 - [ ] Wöchentlich neue Wochenkarte einpflegen (siehe 06)
 
-- Hinweis „Geänderte Öffnungszeiten“ (Leiste oben + Stempel im Kontakt) Anfang Dezember 2026 entfernen. Öffnungszeiten auch im Google-Unternehmensprofil auf 7–14 Uhr ändern.
+- [x] Hinweis „Geänderte Öffnungszeiten“ (Leiste oben + Stempel im Kontakt) entfernen, erledigt 13.12.2026 (siehe 02)
+- [ ] Öffnungszeiten im Google-Unternehmensprofil auf 7–14 Uhr ändern

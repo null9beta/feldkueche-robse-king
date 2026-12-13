@@ -48,4 +48,6 @@ Detaillierte Maße je Sektion: `design_handoff_robse_king/README.md`.
 
 ## Hinweis „Geänderte Öffnungszeiten“ (08.11.2026)
 
-**Entscheidung:** Seit 01.11.2026 Mo–Fr 7–14 Uhr statt 6–14 Uhr. Überall umgestellt (Hero, Status-Pille inkl. Logik, Kontakt, Meta-Beschreibung, JSON-LD). Oben eine weinrote Leiste unter dem Header mit „NEU“-Stempel, alte Zeit durchgestrichen; im Kontakt ein Stempel „neu seit 01.11.“. Leiste per Tweak „Hinweise → hoursNotice“ abschaltbar. · **Begründung:** Stammkunden, die um 6 Uhr kommen, sollen die Änderung sofort sehen. Die Leiste ist bewusst nicht `data-nosnippet`, damit Google die neue Zeit übernehmen kann. · **Offen:** Leiste und Kontakt-Stempel nach ca. 4 Wochen entfernen.
+**Entscheidung:** Seit 01.11.2026 Mo–Fr 7–14 Uhr statt 6–14 Uhr. Überall umgestellt (Hero, Status-Pille inkl. Logik, Kontakt, Meta-Beschreibung, JSON-LD). Oben eine weinrote Leiste unter dem Header mit „NEU“-Stempel, alte Zeit durchgestrichen; im Kontakt ein Stempel „neu seit 01.11.“. Leiste per Tweak „Hinweise → hoursNotice“ abschaltbar. · **Begründung:** Stammkunden, die um 6 Uhr kommen, sollen die Änderung sofort sehen. Die Leiste ist bewusst nicht `data-nosnippet`, damit Google die neue Zeit übernehmen kann.
+
+**Entscheidung (13.12.2026):** Leiste oben und Kontakt-Stempel „neu seit 01.11.“ entfernt, samt CSS (`.notice`, `.since`). Öffnungszeiten bleiben überall Mo–Fr 7–14 Uhr. · **Begründung:** Die Umstellung ist sechs Wochen her; Stammkunden kennen die neue Zeit, der Hinweis wäre nur noch Ballast.
