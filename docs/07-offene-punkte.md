@@ -16,6 +16,7 @@
 - [ ] Umami-Dashboard Realtime prüfen (beide Domains)
 - [ ] Events stichprobenartig testen (PDF-Download, Anruf-Link)
 - [ ] Wöchentlich neue Wochenkarte einpflegen (siehe 06)
+- [ ] Wochenkarte KW 01/2027 bis spätestens So 03.01.2027 einpflegen. Sonst zeigt die Seite nach der Winterpause ab 04.01. noch KW 51 als aktuell (Rückgriff bis 4 Wochen).
 
 - [x] Hinweis „Geänderte Öffnungszeiten“ (Leiste oben + Stempel im Kontakt) entfernen, erledigt 13.12.2026 (siehe 02)
 - [x] Öffnungszeiten im Google-Unternehmensprofil auf 7–14 Uhr ändern, erledigt 13.12.2026

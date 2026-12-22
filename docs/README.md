@@ -1,6 +1,6 @@
 # Dokumentation · Feldküche Robse King Website
 
-Stand: 13.12.2026 · aktuelle Wochenkarte: KW 51 · Seite ist schlankes statisches HTML, gepflegt mit Claude Code im GitHub-Repo, nur `site/` wird veröffentlicht (siehe 09). Live seit 13.12.2026.
+Stand: 22.12.2026 · aktuelle Wochenkarte: KW 51, Winterpause bis 03.01.2027 (siehe 02) · Seite ist schlankes statisches HTML, gepflegt mit Claude Code im GitHub-Repo, nur `site/` wird veröffentlicht (siehe 09). Live seit 13.12.2026.
 
 | Datei | Inhalt |
 |---|---|

@@ -21,6 +21,7 @@ Klicks (`data-umami-event`):
 - Kontakt: Anruf · Kontakt: E-Mail
 - Route planen · Karte: Umgebung
 - Social: Instagram · Facebook · TikTok · WhatsApp · Google-Bewertung
+- Winterpause: Leiste · Winterpause: WhatsApp (nur während der Winterpause sichtbar, siehe 02)
 - Footer: Anruf · Footer: Impressum · Footer: Datenschutz · Footer: Allergene · Footer: Ohne Cookies
 
 Entscheidung: **Jeder Link der Startseite ist getrackt** (außer OSM-Lizenzlink). Desktop- und Mobil-Navigation getrennt, um die Nutzung des Burger-Menüs zu sehen.

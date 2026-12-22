@@ -18,12 +18,50 @@
 
   // Öffnungsstatus (Mo–Fr 7–14 Uhr)
   var now = new Date(), wd = now.getDay(), h = now.getHours();
+
+  // Winterpause: bis zum Datum in data-bis an #wk-pause (erster Öffnungstag) statt Wochenkarte
+  var pauseEl = document.getElementById('wk-pause');
+  var pause = !!pauseEl && now < new Date(pauseEl.dataset.bis + 'T00:00:00');
   var todayIdx = wd >= 1 && wd <= 5 ? wd - 1 : -1;
   var status = document.querySelector('.status');
-  if (status && todayIdx >= 0 && h >= 7 && h < 14) {
+  if (status && !pause && todayIdx >= 0 && h >= 7 && h < 14) {
     status.classList.add('open');
     status.querySelector('.long').textContent = 'Jetzt geöffnet · bis 14 Uhr';
     status.querySelector('.short').textContent = 'Jetzt geöffnet · bis 14 Uhr';
+  }
+
+  if (pause) {
+    pauseEl.hidden = false;
+    document.getElementById('wochenkarte').classList.add('is-pause');
+    var bar = document.getElementById('pause-bar'); if (bar) bar.hidden = false;
+    if (status) { status.querySelector('.long').textContent = 'Winterpause · ab 4. Januar wieder da'; status.querySelector('.short').textContent = 'Ab 4.1. wieder da'; }
+    var hb = document.querySelector('.hero-btns a.primary'); if (hb) hb.textContent = 'Infos zur Winterpause';
+    // Bestell-Bon: Stempel, Nummer ohne Anruf-Link, Hinweis ab wann wieder
+    document.querySelectorAll('.bon .paperbon').forEach(function (b) {
+      b.querySelector('.tag').textContent = 'ab 4. Januar';
+      b.querySelector('.t2').textContent = 'Gerade machen wir Winterpause. Ab Montag, 4. Januar könnt ihr wieder anrufen und vorbestellen.';
+      var a = b.querySelector('a[href^="tel:"]');
+      if (a) { var sp = document.createElement('span'); sp.className = 'tel-off'; sp.textContent = a.textContent; a.replaceWith(sp); }
+      var z = document.createElement('span'); z.className = 'zu'; z.setAttribute('aria-hidden', 'true');
+      z.innerHTML = '<b>Winterpause</b><small>bis 3. Januar</small>';
+      b.parentNode.appendChild(z);
+    });
+    // Schnee: leise rieselnde Flocken im Hero und in der Winterpause-Sektion
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      var small = window.innerWidth < 600;
+      [[document.querySelector('.hero'), small ? 22 : 45], [document.getElementById('wochenkarte'), small ? 18 : 35]].forEach(function (x) {
+        var host = x[0]; if (!host) return;
+        var box = document.createElement('div'); box.className = 'snow'; box.setAttribute('aria-hidden', 'true');
+        var fall = host.offsetHeight + 24;
+        for (var i = 0; i < x[1]; i++) {
+          var f = document.createElement('i'), size = 2 + Math.random() * 4, dur = 9 + Math.random() * 10;
+          f.style.cssText = 'left:' + (Math.random() * 100) + '%;width:' + size + 'px;height:' + size + 'px;opacity:' + (0.35 + Math.random() * 0.5).toFixed(2) +
+            ';filter:blur(' + (size < 3.5 ? 0 : 1) + 'px);--sway:' + Math.round(Math.random() * 60 - 30) + 'px;--fall:' + fall + 'px;animation-duration:' + dur.toFixed(1) + 's;animation-delay:-' + (Math.random() * dur).toFixed(1) + 's';
+          box.appendChild(f);
+        }
+        host.insertBefore(box, host.querySelector('.wrap'));
+      });
+    }
   }
 
   // Karten-Umschalter
@@ -89,7 +127,7 @@
   function findCurrent(i) {
     return load(addDays(target, -7 * i)).then(function (w) { return w || (i < 4 ? findCurrent(i + 1) : null); });
   }
-  if (list) findCurrent(0).then(function (cur) {
+  if (list && !pause) findCurrent(0).then(function (cur) {
     var empty = document.getElementById('wk-empty');
     if (!cur) { list.innerHTML = ''; empty.hidden = false; return; }
     var curMon = new Date(cur.montag + 'T00:00:00');
